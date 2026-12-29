@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politika momba ny fiainana manokana — MyBudget</title>
+  <meta name="description" content="Politika momba ny fiainana manokana an'ny fampiharana MyBudget.">
+  <style>
+    :root {
+      --accent: #7C3AED;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+      --bg: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header { border-bottom: 3px solid var(--accent); padding-bottom: 20px; margin-bottom: 8px; }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
+    .updated { color: var(--muted); font-size: 0.95rem; margin: 0; }
+    h2 {
+      font-size: 1.2rem;
+      margin: 36px 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 22px; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); }
+    .lang { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.9rem; margin-bottom: 16px; }
+    .lang a {
+      text-decoration: none;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--accent);
+    }
+    .lang a:hover { background: #F3EEFE; }
+    .lang a[aria-current="page"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lang a[aria-current="page"]:hover { background: var(--accent); }
+    .lang .sep { color: var(--muted); }
+    .contact {
+      margin-top: 16px;
+      padding: 16px 20px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #FAF9FE;
+    }
+    .contact p { margin: 2px 0; }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <nav class="lang" aria-label="Fiteny">
+        <a href="privacy.html" hreflang="fr" lang="fr">Français</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="privacy-en.html" hreflang="en" lang="en">English</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="privacy-mg.html" hreflang="mg" lang="mg" aria-current="page">Malagasy</a>
+      </nav>
+      <h1>Politika momba ny fiainana manokana an'ny MyBudget</h1>
+      <p class="updated">Daty fanavaozana farany: 29 Desambra 2026</p>
+    </header>
+
+    <h2>1. Fampidirana</h2>
+    <p>MyBudget dia fampiharana finday hitantanana teti-bola manokana, natao ahafahan'ny mpampiasa manara-maso ny vola miditra, ny vola mivoaka, ny kaonty, ny famindram-bola ary ny teti-bola.</p>
+    <p>Ity politika ity dia manazava ny fomba itehirizana, iarovana ary ampiasana ny angona rehefa mampiasa an'i MyBudget ianao.</p>
+
+    <h2>2. Angona karakaraina</h2>
+    <p>Ireto ny angona azonao ampidirina ao amin'ny fampiharana:</p>
+    <ul>
+      <li>Ny mombamomba ny momba anao (profil).</li>
+      <li>Ny kaonty ara-bola noforoninao.</li>
+      <li>Ny vola miditra sy ny vola mivoaka voarakitra.</li>
+      <li>Ny famindram-bola eo amin'ny kaonty.</li>
+      <li>Ny teti-bola sy ny sokajy.</li>
+      <li>Ny sasany amin'ireo safidy ao amin'ny fampiharana.</li>
+      <li>Ny angona ilaina hiarovana ny fidirana amin'ny fampiharana.</li>
+    </ul>
+
+    <h2>3. Fitahirizana ny angona</h2>
+    <p>Amin'ny kinova ampiasaina amin'izao fotoana izao, MyBudget dia mitahiry ny angona ara-bola ao an-toerana ao amin'ny tahiry angona SQLite an'ny fampiharana, ao amin'ny fitaovanao.</p>
+    <p>Ny angona fiarovana, indrindra ny kaody PIN, dia ampaisaina ao amin'ny fitahirizana azo antoka an'ny Android.</p>
+    <p>Tsy manana lohamilina (serveur) handray na hampifanaraka ny angonao manokana i MyBudget amin'izao fotoana izao.</p>
+
+    <h2>4. Fanamarinana biometrika</h2>
+    <p>Rehefa mampandeha ny fanamarinana biometrika ianao, dia mampiasa ny rafitra fanamarinana omen'ny fitaovanao Android i MyBudget.</p>
+    <p>Tsy mandray na mitahiry ny dian-tanana, ny angona momba ny tarehy na ny modely biometrika ao amin'ny fitaovanao ny fampiharana.</p>
+    <p>Ireo angona ireo dia mijanona eo ambany fifehezan'ny rafitra fiarovana ao amin'ny fitaovanao.</p>
+
+    <h2>5. Fizarana sy fampitana ny angona</h2>
+    <p>Amin'ny kinova ankehitriny, ny angona manokana sy ara-bola voarakitra ao amin'ny MyBudget dia tsy alefa any amin'ny lohamilina MyBudget.</p>
+    <p>Tsy nahitana rafitra dokam-barotra, fitaovana famakafakana na rafitra fanaraha-maso avy amin'ny antoko fahatelo tao amin'ireo singa nodinihina amin'ity kinova ity.</p>
+    <p>Ity fanambarana ity dia mikasika ny kinova ankehitriny ary azo havaozina raha ampidirina ao ny serivisy vaovao.</p>
+
+    <h2>6. Fiarovana ny angona</h2>
+    <p>Mampiasa indrindra i MyBudget:</p>
+    <ul>
+      <li>Ny fitahirizana manokana an'ny fampiharana Android.</li>
+      <li>Tahiry angona SQLite ao an-toerana.</li>
+      <li>Ny fitahirizana azo antoka an'ny Android ho an'ny angona fiarovana.</li>
+      <li>Rafitra fiarovana amin'ny alalan'ny kaody PIN.</li>
+      <li>Ny fanamarinana biometrika tsy voatery.</li>
+    </ul>
+    <p>Na izany aza, tsy misy fomba fitahirizana na fiarovana afaka manome antoka fiarovana tanteraka.</p>
+
+    <h2>7. Fitazonana sy famafana ny angona</h2>
+    <p>Mijanona ao amin'ny fitaovanao ny angona raha tsy voafafa izy.</p>
+    <p>Tokony ho fantatrao fa ny kinova ankehitriny dia tsy mbola manolotra fiasa feno hitahiry sy hamerenana ny tahiry angona, na hamafa tanteraka ny mombamomba ny mpampiasa (profil).</p>
+    <p>Ny famafana ny angon'ny fampiharana avy amin'ny safidin'ny Android na ny famoahana (désinstallation) ny fampiharana dia mety hiteraka fahaverezana maharitra.</p>
+    <p>Ny famafana kaonty ara-bola ao amin'ny fampiharana dia samihafa amin'ny famafana tanteraka ny mombamomba ny mpampiasa, ary mety iharan'fepetra mifandray amin'ny tantaran'ny fifampiraharahana.</p>
+
+    <h2>8. Tahiry (sauvegardes)</h2>
+    <p>Ny tahiry mandeha ho azy ataon'ny Android ho an'ny angon'ny MyBudget dia tsy mandeha amin'ny fanamboarana ankehitriny.</p>
+    <p>Noho izany dia zava-dehibe ny tsy fiheverana ho voatahiry ho azy ny angona voarakitra ao amin'ny fampiharana.</p>
+
+    <h2>9. Fiainana manokana ny ankizy</h2>
+    <p>Tsy natao manokana hakana angona manokana amin'ny ankizy i MyBudget.</p>
+    <p>Tokony hiaro ny mpitaiza ankizy mba hampiasa ny fampiharana mifanaraka amin'ny fitsipika mihatra.</p>
+
+    <h2>10. Fanovana ity politika ity</h2>
+    <p>Azo havaozina ity politika ity rehefa mivoatra ny fiasa, ny serivisy na ny fomba fitantanana ny angona ao amin'ny MyBudget.</p>
+    <p>Havoaka ao amin'ny adiresy ofisialin'ny politika momba ny fiainana manokana ny kinova farany indrindra.</p>
+
+    <h2>11. Fifandraisana</h2>
+    <p>Ho an'ny fanontaniana rehetra momba ity politika momba ny fiainana manokana ity na ny fitantanana ny angona ao amin'ny MyBudget, dia azonao ifandraisana ny tompon'andraikitra amin'ny fampiharana amin'ity adiresy ity:</p>
+    <div class="contact">
+      <p><strong>Tompon'andraikitra:</strong> Mpamoaka ny MyBudget</p>
+      <p><strong>Adiresy imailaka:</strong> <a href="mailto:maminiainaleonardo@gmail.com">maminiainaleonardo@gmail.com</a></p>
+      <p><strong>Fampiharana:</strong> MyBudget</p>
+    </div>
+
+    <footer>
+      <p>MyBudget — Politika momba ny fiainana manokana. Daty fanavaozana farany: 29 Desambra 2026.</p>
+    </footer>
+  </main>
+</body>
+</html>
